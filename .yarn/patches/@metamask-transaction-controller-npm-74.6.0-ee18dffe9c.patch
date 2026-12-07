@@ -1,0 +1,27 @@
+diff --git a/dist/types.d.ts b/dist/types.d.ts
+index 5ae2a3a3b19f07856966e18cb92fc5710587697a..c0811041e4c54bf4a50c0e5c0171541f61039284 100644
+--- a/dist/types.d.ts
++++ b/dist/types.d.ts
+@@ -850,7 +850,9 @@ export declare enum TransactionType {
+ }
+ export declare enum TransactionContainerType {
+     /** Transaction has been converted to a delegation including caveats to validate the simulated balance changes. */
+-    EnforcedSimulations = "enforcedSimulations"
++    EnforcedSimulations = "enforcedSimulations",
++    /** Transaction has calls appended that reset any token approvals granted and spent by the transaction. */
++    RevokeApproval = "revokeApproval"
+ }
+ /**
+  * Standard data concerning a transaction to be processed by the blockchain.
+diff --git a/dist/types.js b/dist/types.js
+index 56fb5bc1172a63ce1ea4a8ee1a650ccf9a96c463..88fa20c1996b2bfb21a3e57ebf461f4c69c9fd9e 100644
+--- a/dist/types.js
++++ b/dist/types.js
+@@ -330,6 +330,7 @@ export var TransactionContainerType;
+ (function (TransactionContainerType) {
+     /** Transaction has been converted to a delegation including caveats to validate the simulated balance changes. */
+     TransactionContainerType["EnforcedSimulations"] = "enforcedSimulations";
++    TransactionContainerType["RevokeApproval"] = "revokeApproval";
+ })(TransactionContainerType || (TransactionContainerType = {}));
+ /**
+  * Specifies the shape of the base transaction parameters.

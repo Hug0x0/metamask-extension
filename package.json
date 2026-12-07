@@ -175,7 +175,7 @@
   },
   "resolutions": {
     "test-exclude@npm:8.0.0/glob": "^14.0.2",
-    "@metamask/transaction-controller": "^74.6.0",
+    "@metamask/transaction-controller": "patch:@metamask/transaction-controller@npm%3A74.6.0#~/.yarn/patches/@metamask-transaction-controller-npm-74.6.0-ee18dffe9c.patch",
     "sockjs@npm:0.3.24/websocket-driver": "^0.8.2",
     "@fastify/otel@npm:0.16.0/minimatch": "^11.0.9",
     "@typescript-eslint/typescript-estree@npm:7.18.0/minimatch": "^11.0.9",
@@ -512,7 +512,7 @@
     "@metamask/stellar-wallet-snap": "^2.1.0",
     "@metamask/storage-service": "^2.0.0",
     "@metamask/subscription-controller": "^16.0.0",
-    "@metamask/transaction-controller": "^74.6.0",
+    "@metamask/transaction-controller": "patch:@metamask/transaction-controller@npm%3A74.6.0#~/.yarn/patches/@metamask-transaction-controller-npm-74.6.0-ee18dffe9c.patch",
     "@metamask/transaction-pay-controller": "^33.5.0",
     "@metamask/transaction-pay-middleware": "^2.0.4",
     "@metamask/tron-wallet-snap": "^4.6.0",

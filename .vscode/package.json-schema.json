@@ -38,6 +38,10 @@
             "@lavamoat/webpack": {
               "type": "string",
               "description": "Sorts generated Webpack policy optimization notes so traversal order cannot cause policy validation diffs. Remove the patch once https://github.com/LavaMoat/LavaMoat/pull/2172 is released."
+            },
+            "@metamask/transaction-controller": {
+              "type": "string",
+              "description": "Patched to add `TransactionContainerType.RevokeApproval` (CONF-820) ahead of its release in MetaMask/core#11928. See the matching resolution."
             }
           }
         },
@@ -130,6 +134,10 @@
             "ts-mixer@npm:^6.0.3": {
               "type": "string",
               "description": "ts-mixer exports a `browser` field that points to the ESM version, but our build system can't process it. This resolution and patch file forces the CommonJS version to be used instead."
+            },
+            "@metamask/transaction-controller": {
+              "type": "string",
+              "description": "Patched to add `TransactionContainerType.RevokeApproval` (CONF-820) ahead of its release in MetaMask/core#11928. Remove the patch here and in `dependencies` once a release with core#11928 is available, and bump to it."
             },
             "tar": {
               "type": "string",
